@@ -1,0 +1,44 @@
+{
+  "name": "retac-hr",
+  "version": "1.0.0",
+  "description": "Bilingual employee leave management for RETAC El Arish Hotel",
+  "scripts": {
+    "test": "node tests/database.test.mjs && node tests/workbook.test.mjs",
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "test:ui": "playwright test",
+    "test:postgres": "RETAC_NATIVE_TEST=1 node tests/database.test.mjs",
+    "test:services": "node tests/services.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@radix-ui/react-dialog": "1.3.3",
+    "@supabase/supabase-js": "2.120.0",
+    "exceljs": "4.4.0",
+    "lucide-react": "1.88.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.1",
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "embedded-postgres": "17.12.0-beta.19",
+    "eslint": "9.39.5",
+    "pg": "8.23.1",
+    "prettier": "3.10.2",
+    "supabase": "3.5.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0",
+    "vite": "7.3.8"
+  },
+  "private": true
+}

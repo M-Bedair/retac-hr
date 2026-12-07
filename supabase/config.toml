@@ -1,0 +1,5 @@
+project_id = "retac-hr"
+[auth]
+enable_signup = false
+[functions.invite-user]
+verify_jwt = false
